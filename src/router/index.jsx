@@ -35,8 +35,8 @@ export const AppRouter = () => {
               </ProtectedRoute>
             }
           />
-          <Route path="*" element={<NotFound />} />
         </Route>
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );
